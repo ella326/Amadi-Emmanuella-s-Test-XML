@@ -1,0 +1,68 @@
+{ 
+    "items" : [
+        {
+            "name":"Laptop",
+            "price":2.66,
+            "date":"2/4/2026",
+        }
+        
+    
+{
+            "name":"Mouse"
+            "price":3.61,
+            "date":"2/4/2026",
+        }
+
+
+{
+            "name":"Phone",
+            "price":4.73,
+            "date":"2/4/2026",
+        }
+
+
+{
+            "name":"Smartwatches",
+            "price":6.35,
+            "date":"2/4/2026",
+        }
+
+{
+            "name":"Power bank",
+            "price":3.31,
+            "date":"2/4/2026",
+
+        }
+
+        {
+            "name":"Tablets",
+            "price":4.56,
+            "date":"2/4/2026",
+        }
+
+        {
+            "name":"Mousepad",,
+            "price":4.12,
+            "date":"2/4/2026",
+        }
+
+        {
+            "name":"Laptop bag"
+            "price":3.12,
+            "date":"2/4/2026"
+        }
+
+        {
+            "name":"Harddrive",
+            "price":2.86,
+            "date":"2/4/2026",
+        },
+
+        {
+            "name" :"Flashdrive",
+            "price":5.65,
+            "date":"2/4/2026",
+        },
+    ]
+
+}

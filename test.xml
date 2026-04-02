@@ -1,0 +1,68 @@
+<students>
+    <name>Betty</name>
+    <class>Grade 7</class>
+    <dob>11/03/2018</dob>
+    <email>betty346@gmail.com</email>
+    <phonenumber>07015675825</phonenumber>
+    
+    <name>Ayce</name>
+    <class>Grad 11</class>
+    <dob>3/3/2013</dob>
+    <email>ayce77@yahoo.com</email>
+    <phonenumber>08030406696</phonenumber>
+    
+    <name>Pamela</name>
+    <class>Grade 8</class>
+    <dob>2/2/2014</dob>
+    <email>pamela96@gmail.com</email>
+    <phonenumber>08033852496</phonenumber>
+    
+    <name>Joan</name>
+    <class>Grade 9</class>
+    <dob>1/1/2013</dob>
+    <email>joan12@yahoo.com</email>
+    <phonenumber>08033392007</phonenumber>
+    
+    <name>Marie</name>
+    <class>Grade 8</class>
+    <dob>9/6/2015</dob>
+    <email>marie9@gmail.com</email>
+    <phonenumber>08060151188</phonenumber>
+    
+    <name>August</name>
+    <class>Grade 9</class>
+    <dob>17/5/2013</dob>
+    <email>august44@gmail.com</email>
+    <phonenumber>08163780147</phonenumber>
+    
+    <name>Angel</name>
+    <class>Grade 8</class>
+    <dob>19/7/2014</dob>
+    <email>angel37@yahoo.com</email>
+    <phonenumber>08104416891</phonenumber>
+    
+    <name>Andre</name>
+    <class>Grade 10</class>
+    <dob>12/12/2012</dob>
+    <email>andre5@gmail.com</email>
+    <phonenumber>09160000826</phonenumber>  
+    
+    <name>Alex</name>
+    <class>Grade 11</class>
+    <dob>7/09/2013</dob>
+    <email>alex76@gmail.com</email>
+    <phonenumber>07086654637</phonenumber> 
+    
+    <name>Joshua</name>
+    <class>Grade 10</class>
+    <dob>14/02/2010</dob>
+    <email>daisy37@yahoo.com</email>
+    <phonenumber>08121179014</phonenumber>
+    
+    <name>Moukhtar Shuaibu</name>
+    <class>Grade 12</class>
+    <dob>30/11/2000</dob>
+    <email>shuaibu_mk@gmail.com</email>
+    <phonenumber>09034215679</phonenumber> 
+    
+</students>
